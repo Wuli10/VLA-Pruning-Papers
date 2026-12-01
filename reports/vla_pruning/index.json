@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T16:00:38Z",
+  "updated_at": "2026-12-01T16:20:38Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -100,10 +100,12 @@
       "url": "https://arxiv.org/abs/2611.28256",
       "first_seen_report": "reports/vla_pruning/2026-11-25.md",
       "scope": "Training-free visual token pruning plus action block caching; pi0.5 global/wrist cameras on LIBERO",
-      "status": "arXiv v1 preprint; DATE 2027 acceptance claimed in author arXiv comment, official record not independently verified",
+      "status": "arXiv v2 preprint; DATE 2027 acceptance claimed in author arXiv comment, official record not independently verified",
       "method_category": "Training-free",
-      "latest_version": "v1",
-      "code_status": "Paper did not report a code link"
+      "latest_version": "v2",
+      "code_status": "Paper did not report a code link",
+      "latest_submitted_utc": "2026-11-28T13:31:55Z",
+      "latest_version_note": "arXiv v2 date verified during 2026-12-02 scan; substantive method or experiment changes not independently established"
     },
     {
       "canonical_id": "arxiv:2611.31954",
@@ -120,6 +122,21 @@
       "method_category": "Training-free",
       "latest_version": "v1",
       "code_status": "Project page exists; public code repository not verified"
+    },
+    {
+      "canonical_id": "arxiv:2611.40787",
+      "arxiv_id": "2611.40787",
+      "title": "MOSAIC-VLA: Merged Visual Tokens Need Their Weight Back",
+      "submitted_utc": "2026-11-30T09:40:51Z",
+      "first_public_date": "2026-12-01",
+      "first_public_basis": "Listed in arXiv cs.RO new submissions for Tuesday, 1 December 2026",
+      "url": "https://arxiv.org/abs/2611.40787",
+      "first_seen_report": "reports/vla_pruning/2026-12-02.md",
+      "scope": "Training-free within-camera visual token merging and log member-count attention correction; OpenVLA-OFT and pi0.5; LIBERO, LIBERO-Plus, dual-camera real robot",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-free",
+      "latest_version": "v1",
+      "code_status": "Paper did not report a public MOSAIC-VLA code link"
     }
   ],
   "supplementary_papers": [
@@ -227,6 +244,19 @@
       "first_seen_report": "reports/vla_pruning/2026-11-25.md",
       "scope": "VLM-only; no robot manipulation or VLA experiment reported; supplementary methodological relevance",
       "status": "arXiv v1 preprint"
+    },
+    {
+      "canonical_id": "arxiv:2611.39210",
+      "arxiv_id": "2611.39210",
+      "title": "CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs",
+      "submitted_utc": "2026-11-29T01:23:29Z",
+      "first_public_date": "2026-12-01",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Tuesday, 1 December 2026",
+      "url": "https://arxiv.org/abs/2611.39210",
+      "first_seen_report": "reports/vla_pruning/2026-12-02.md",
+      "scope": "Multi-view 3D VLM question answering only; no robot manipulation or VLA experiment reported",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-free"
     }
   ],
   "scans": [
@@ -515,6 +545,26 @@
       "report_path": "reports/vla_pruning/2026-11-30.md",
       "new_primary_count": 0,
       "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-01",
+      "window_start_utc": "2026-11-27T16:08:17Z",
+      "window_end_utc": "2026-11-30T16:08:17Z",
+      "report_path": "reports/vla_pruning/2026-12-01.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": true
+    },
+    {
+      "report_date": "2026-12-02",
+      "window_start_utc": "2026-11-28T16:02:38Z",
+      "window_end_utc": "2026-12-01T16:02:38Z",
+      "report_path": "reports/vla_pruning/2026-12-02.md",
+      "new_primary_count": 1,
+      "new_supplementary_count": 1,
       "updated_primary_count": 0,
       "backfilled": false
     }
