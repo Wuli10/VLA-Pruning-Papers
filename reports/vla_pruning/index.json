@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T01:30:13Z",
+  "updated_at": "2026-12-09T16:07:21Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -210,6 +210,24 @@
       "status": "Vicinagearth 3, article 20 (2026); accepted 2026-11-02; published 2026-12-07",
       "method_category": "Training-free",
       "code_status": "No public repository in publisher article; available from first author upon reasonable request"
+    },
+    {
+      "canonical_id": "arxiv:2610.05273",
+      "arxiv_id": "2610.05273",
+      "title": "When and What to Prune? Stage-Aware Visual Token Pruning for Efficient VLA",
+      "submitted_utc": "2026-10-04T14:47:27Z",
+      "first_public_date": null,
+      "first_public_status": "arXiv v1 submission verified; first public announcement date not independently verified",
+      "url": "https://arxiv.org/abs/2610.05273",
+      "first_seen_report": "reports/vla_pruning/2026-12-10.md",
+      "first_seen_as": "important_update_of_existing_paper; backfilled, not a new 72-hour paper",
+      "scope": "Training-free stage-aware visual token pruning from action-to-visual attention, LIBERO/SIMPLER/real robot",
+      "status": "Listed in official NeurIPS 2026 Downloads catalog; arXiv v2",
+      "official_venue_url": "https://neurips.cc/Downloads/2026",
+      "method_category": "Training-free",
+      "latest_version": "v2",
+      "latest_submitted_utc": "2026-12-08T17:27:23Z",
+      "latest_version_note": "v1 and v2 abstracts match; substantial method or experiment changes not verified"
     }
   ],
   "supplementary_papers": [
@@ -760,6 +778,17 @@
       "new_primary_count": 1,
       "new_supplementary_count": 0,
       "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-10",
+      "window_start_utc": "2026-12-06T16:07:21Z",
+      "window_end_utc": "2026-12-09T16:07:21Z",
+      "report_path": "reports/vla_pruning/2026-12-10.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 0,
+      "updated_primary_count": 1,
+      "indexed_existing_update_count": 1,
       "backfilled": false
     }
   ]
