@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T16:02:55Z",
+  "updated_at": "2026-12-09T01:30:13Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -197,6 +197,19 @@
       "method_category": "Training-free",
       "latest_version": "v1",
       "code_status": "Authors say code will be released; no verifiable code repository in paper"
+    },
+    {
+      "canonical_id": "doi:10.1007/s44336-026-00049-w",
+      "doi": "10.1007/s44336-026-00049-w",
+      "title": "BiSelect: bias-corrected two-stage token pruning for efficient vision-language-action models",
+      "first_public_date": "2026-12-07",
+      "first_public_basis": "Springer Nature journal article Published / Version of record date; no earlier same-title preprint found in this scan",
+      "url": "https://doi.org/10.1007/s44336-026-00049-w",
+      "first_seen_report": "reports/vla_pruning/2026-12-09.md",
+      "scope": "Training-free two-stage post-vision-encoder token pruning within shallow VLA LLM; OpenVLA, OpenVLA-OFT, CogACT, pi0.5; LIBERO, SIMPLER, real robot with main and dual wrist cameras",
+      "status": "Vicinagearth 3, article 20 (2026); accepted 2026-11-02; published 2026-12-07",
+      "method_category": "Training-free",
+      "code_status": "No public repository in publisher article; available from first author upon reasonable request"
     }
   ],
   "supplementary_papers": [
@@ -736,6 +749,16 @@
       "report_path": "reports/vla_pruning/2026-12-08.md",
       "new_primary_count": 1,
       "new_supplementary_count": 1,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-09",
+      "window_start_utc": "2026-12-06T01:30:13Z",
+      "window_end_utc": "2026-12-09T01:30:13Z",
+      "report_path": "reports/vla_pruning/2026-12-09.md",
+      "new_primary_count": 1,
+      "new_supplementary_count": 0,
       "updated_primary_count": 0,
       "backfilled": false
     }
