@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T16:04:39Z",
+  "updated_at": "2026-12-11T16:16:28Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -38,10 +38,10 @@
       "url": "https://arxiv.org/abs/2611.08827",
       "first_seen_report": "reports/vla_pruning/2026-11-10.md",
       "scope": "Training-free visual patch pruning and merging before encoder plus embedding pruning after encoder; OpenVLA-OFT/pi0.5, LIBERO/VLABench/real robot",
-      "status": "arXiv v2 preprint; no verified conference acceptance",
-      "latest_version": "v2",
-      "latest_submitted_utc": "2026-11-11T08:35:25Z",
-      "latest_version_note": "Abstract replaces method-name placeholder and adds project URL; no verified major method or experiment change"
+      "status": "arXiv v3 preprint; no verified conference acceptance",
+      "latest_version": "v3",
+      "latest_submitted_utc": "2026-12-10T00:12:06Z",
+      "latest_version_note": "v3 uploaded 2026-12-10; no verified major method, experimental, acceptance, or code-release update; not separately reported"
     },
     {
       "canonical_id": "arxiv:2611.13030",
@@ -228,6 +228,36 @@
       "latest_version": "v2",
       "latest_submitted_utc": "2026-12-08T17:27:23Z",
       "latest_version_note": "v1 and v2 abstracts match; substantial method or experiment changes not verified"
+    },
+    {
+      "canonical_id": "arxiv:2612.16444",
+      "arxiv_id": "2612.16444",
+      "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+      "submitted_utc": "2026-12-10T09:42:20Z",
+      "first_public_utc": null,
+      "first_public_date": "2026-12-11",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Friday 2026-12-11",
+      "url": "https://arxiv.org/abs/2612.16444",
+      "first_seen_report": "reports/vla_pruning/2026-12-12.md",
+      "scope": "Training-based post-encoder cross-view visual token selection and aggregation; pi0.5, GR00T N1.6; LIBERO, LIBERO-Plus, NERO real robot, AGIBOT A3 Ultra",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "latest_version": "v1",
+      "code_status": "Paper links https://github.com/leoboynju/focalroute but repository returned 404 at 2026-12-12 check"
+    },
+    {
+      "canonical_id": "arxiv:2612.15996",
+      "arxiv_id": "2612.15996",
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "submitted_utc": "2026-12-10T02:04:45Z",
+      "first_public_utc": null,
+      "first_public_date": "2026-12-11",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Friday 2026-12-11",
+      "url": "https://arxiv.org/abs/2612.15996",
+      "first_seen_report": "reports/vla_pruning/2026-12-12.md",
+      "scope": "Training-based additional-camera token compression via one DINOv3 CLS token per camera into action side; GR00T N1.7 and pi0.5; RoboCasa-GR1, ColosseumV2, OoS-Bench",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "latest_version": "v1",
+      "code_status": "No code URL reported in paper"
     }
   ],
   "supplementary_papers": [
@@ -799,6 +829,17 @@
       "new_primary_count": 0,
       "new_supplementary_count": 0,
       "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-12",
+      "window_start_utc": "2026-12-08T16:12:45Z",
+      "window_end_utc": "2026-12-11T16:12:45Z",
+      "report_path": "reports/vla_pruning/2026-12-12.md",
+      "new_primary_count": 2,
+      "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "metadata_refresh_count": 1,
       "backfilled": false
     }
   ]
