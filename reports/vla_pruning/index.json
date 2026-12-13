@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T16:08:42Z",
+  "updated_at": "2026-12-13T16:08:11Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -847,6 +847,16 @@
       "window_start_utc": "2026-12-09T16:07:50Z",
       "window_end_utc": "2026-12-12T16:07:50Z",
       "report_path": "reports/vla_pruning/2026-12-13.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-14",
+      "window_start_utc": "2026-12-10T16:05:56Z",
+      "window_end_utc": "2026-12-13T16:05:56Z",
+      "report_path": "reports/vla_pruning/2026-12-14.md",
       "new_primary_count": 0,
       "new_supplementary_count": 0,
       "updated_primary_count": 0,
