@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T16:08:11Z",
+  "updated_at": "2026-12-14T16:11:23Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -429,6 +429,22 @@
       "status": "arXiv v1; AAAI 2027 acceptance claimed in author comment, official record not independently verified",
       "code_url": "https://github.com/fanyunfeng-bit/SMVP",
       "code_status": "Linked public repository exists but contained only README when checked"
+    },
+    {
+      "canonical_id": "arxiv:2612.18487",
+      "arxiv_id": "2612.18487",
+      "title": "From Tokens to Physical Evidence: Query-Aware Visual Compression for Efficient 3D-VLMs",
+      "submitted_utc": "2026-12-11T13:26:13Z",
+      "first_public_date": "2026-12-14",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Monday 14 December 2026",
+      "url": "https://arxiv.org/abs/2612.18487",
+      "first_seen_report": "reports/vla_pruning/2026-12-15.md",
+      "scope": "Training-free multi-view 3D-VLM visual token group selection, fusion and pruning; no robotic manipulation or VLA policy experiment",
+      "status": "arXiv v1 preprint; AAAI 2027 acceptance claimed by authors but official record not independently verified",
+      "method_category": "Training-free",
+      "latest_version": "v1",
+      "code_url": "https://github.com/qiaomu0516/Q3DPress",
+      "code_status": "Public repository contains README, pyproject.toml and Python package files"
     }
   ],
   "scans": [
@@ -859,6 +875,16 @@
       "report_path": "reports/vla_pruning/2026-12-14.md",
       "new_primary_count": 0,
       "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-15",
+      "window_start_utc": "2026-12-11T16:11:23Z",
+      "window_end_utc": "2026-12-14T16:11:23Z",
+      "report_path": "reports/vla_pruning/2026-12-15.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 1,
       "updated_primary_count": 0,
       "backfilled": false
     }
