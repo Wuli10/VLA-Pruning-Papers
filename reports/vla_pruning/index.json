@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T16:11:23Z",
+  "updated_at": "2026-12-16T01:36:06Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -258,6 +258,51 @@
       "status": "arXiv v1 preprint; no verified conference acceptance",
       "latest_version": "v1",
       "code_status": "No code URL reported in paper"
+    },
+    {
+      "first_public_date": "2026-12-15",
+      "first_public_basis": "Listed in arXiv new submissions for Tuesday 15 December 2026",
+      "first_seen_report": "reports/vla_pruning/2026-12-16.md",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-free",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code URL reported in paper",
+      "canonical_id": "arxiv:2612.21026",
+      "arxiv_id": "2612.21026",
+      "title": "One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models",
+      "submitted_utc": "2026-12-13T18:07:15Z",
+      "url": "https://arxiv.org/abs/2612.21026",
+      "scope": "Training-free action-horizon-aware in-LLM visual token pruning; OpenVLA-OFT dual-view LIBERO and real robot, DB-OFT SimplerEnv"
+    },
+    {
+      "first_public_date": "2026-12-15",
+      "first_public_basis": "Listed in arXiv new submissions for Tuesday 15 December 2026",
+      "first_seen_report": "reports/vla_pruning/2026-12-16.md",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-free",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code URL reported in paper",
+      "canonical_id": "arxiv:2612.22290",
+      "arxiv_id": "2612.22290",
+      "title": "Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation",
+      "submitted_utc": "2026-12-14T13:56:38Z",
+      "url": "https://arxiv.org/abs/2612.22290",
+      "scope": "Training-free execution-progress-aware post-encoder/in-LLM visual token pruning; OpenVLA-OFT, OpenVLA, CogACT; LIBERO, SimplerEnv, CALVIN, RoboCasa365"
+    },
+    {
+      "first_public_date": "2026-12-15",
+      "first_public_basis": "Listed in arXiv new submissions for Tuesday 15 December 2026",
+      "first_seen_report": "reports/vla_pruning/2026-12-16.md",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-free",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code URL reported in paper",
+      "canonical_id": "arxiv:2612.22363",
+      "arxiv_id": "2612.22363",
+      "title": "CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models",
+      "submitted_utc": "2026-12-14T14:37:23Z",
+      "url": "https://arxiv.org/abs/2612.22363",
+      "scope": "Training-free HEVC coding-prior post-vision-encoder pre-LLM visual token selection; OpenVLA-OFT dual-view LIBERO; SO-101 qualitative rollout"
     }
   ],
   "supplementary_papers": [
@@ -885,6 +930,16 @@
       "report_path": "reports/vla_pruning/2026-12-15.md",
       "new_primary_count": 0,
       "new_supplementary_count": 1,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-16",
+      "window_start_utc": "2026-12-13T01:36:06Z",
+      "window_end_utc": "2026-12-16T01:36:06Z",
+      "report_path": "reports/vla_pruning/2026-12-16.md",
+      "new_primary_count": 3,
+      "new_supplementary_count": 0,
       "updated_primary_count": 0,
       "backfilled": false
     }
