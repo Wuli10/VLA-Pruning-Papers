@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T01:36:06Z",
+  "updated_at": "2026-12-16T16:00:37Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -303,6 +303,22 @@
       "submitted_utc": "2026-12-14T14:37:23Z",
       "url": "https://arxiv.org/abs/2612.22363",
       "scope": "Training-free HEVC coding-prior post-vision-encoder pre-LLM visual token selection; OpenVLA-OFT dual-view LIBERO; SO-101 qualitative rollout"
+    },
+    {
+      "canonical_id": "arxiv:2612.23894",
+      "arxiv_id": "2612.23894",
+      "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+      "submitted_utc": "2026-12-15T07:13:07Z",
+      "first_public_date": "2026-12-16",
+      "first_public_basis": "Listed in arXiv cs.RO new submissions for Wednesday 16 December 2026",
+      "url": "https://arxiv.org/abs/2612.23894",
+      "first_seen_report": "reports/vla_pruning/2026-12-17.md",
+      "scope": "Training-free hidden-state relevance-diversity visual token pruning in Transformer before layer 3; OpenVLA and pi0.5 on LIBERO, CogACT on SIMPLER; pi0.5 two-camera allocation comparison",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-free",
+      "latest_version": "v1",
+      "code_url": "https://github.com/KU-AIVS/SIFT-VLA",
+      "code_status": "Public repository contains OpenVLA and pi0.5 selector implementation files"
     }
   ],
   "supplementary_papers": [
@@ -939,6 +955,16 @@
       "window_end_utc": "2026-12-16T01:36:06Z",
       "report_path": "reports/vla_pruning/2026-12-16.md",
       "new_primary_count": 3,
+      "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-17",
+      "window_start_utc": "2026-12-13T16:00:37Z",
+      "window_end_utc": "2026-12-16T16:00:37Z",
+      "report_path": "reports/vla_pruning/2026-12-17.md",
+      "new_primary_count": 1,
       "new_supplementary_count": 0,
       "updated_primary_count": 0,
       "backfilled": false
