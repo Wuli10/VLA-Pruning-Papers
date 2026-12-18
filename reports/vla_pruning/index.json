@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T16:09:33Z",
+  "updated_at": "2026-12-18T16:10:58Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -521,6 +521,38 @@
       "latest_version": "v1",
       "code_url": "https://github.com/qiaomu0516/Q3DPress",
       "code_status": "Public repository contains README, pyproject.toml and Python package files"
+    },
+    {
+      "canonical_id": "arxiv:2612.25979",
+      "arxiv_id": "2612.25979",
+      "title": "SeamPrune: One Visual-Token Pruner for Any Driving VLA",
+      "submitted_utc": "2026-12-16T06:21:43Z",
+      "first_public_date": "2026-12-17",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Thursday 17 December 2026",
+      "url": "https://arxiv.org/abs/2612.25979",
+      "first_seen_report": "reports/vla_pruning/2026-12-19.md",
+      "scope": "Training-based pre-LLM visual token scoring distilled from attention; driving VLA on NAVSIM/CARLA and first-person games; no robotic manipulation experiment",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-based",
+      "latest_version": "v1",
+      "code_url": "https://github.com/Yanyeoo/SeamPrune",
+      "code_status": "Public repository has inference selectors and evaluation harness; training scripts and scorer weights not released"
+    },
+    {
+      "canonical_id": "arxiv:2612.25768",
+      "arxiv_id": "2612.25768",
+      "title": "Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models",
+      "submitted_utc": "2026-12-16T02:32:25Z",
+      "first_public_date": "2026-12-17",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Thursday 17 December 2026",
+      "url": "https://arxiv.org/abs/2612.25768",
+      "first_seen_report": "reports/vla_pruning/2026-12-19.md",
+      "scope": "Training-based cross-sensor shared-budget visual token selection in VLMs; RGB-thermal/RGB-depth VQA; no VLA policy or robotic manipulation experiment",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-based",
+      "latest_version": "v1",
+      "code_url": "https://github.com/Hatins/P2F",
+      "code_status": "Public repository linked from project page"
     }
   ],
   "scans": [
@@ -991,6 +1023,16 @@
       "report_path": "reports/vla_pruning/2026-12-18.md",
       "new_primary_count": 1,
       "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-19",
+      "window_start_utc": "2026-12-15T16:10:58Z",
+      "window_end_utc": "2026-12-18T16:10:58Z",
+      "report_path": "reports/vla_pruning/2026-12-19.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 2,
       "updated_primary_count": 0,
       "backfilled": false
     }
