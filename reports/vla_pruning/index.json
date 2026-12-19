@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T16:10:58Z",
+  "updated_at": "2026-12-19T16:01:08Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -553,6 +553,21 @@
       "latest_version": "v1",
       "code_url": "https://github.com/Hatins/P2F",
       "code_status": "Public repository linked from project page"
+    },
+    {
+      "canonical_id": "arxiv:2612.28346",
+      "arxiv_id": "2612.28346",
+      "title": "PeekTok: Pre-Encoder Nested Tokenization for High-Resolution Transformers",
+      "submitted_utc": "2026-12-17T10:27:52Z",
+      "first_public_date": "2026-12-18",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Friday 18 December 2026",
+      "url": "https://arxiv.org/abs/2612.28346",
+      "first_seen_report": "reports/vla_pruning/2026-12-20.md",
+      "scope": "Mixed training-free or trained-scorer pre-vision-encoder adaptive visual tokenization for frozen VLMs; high-resolution VQA only, no VLA policy or robotic manipulation experiment",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Mixed",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code URL reported in paper"
     }
   ],
   "scans": [
@@ -1033,6 +1048,16 @@
       "report_path": "reports/vla_pruning/2026-12-19.md",
       "new_primary_count": 0,
       "new_supplementary_count": 2,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-20",
+      "window_start_utc": "2026-12-16T16:01:08Z",
+      "window_end_utc": "2026-12-19T16:01:08Z",
+      "report_path": "reports/vla_pruning/2026-12-20.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 1,
       "updated_primary_count": 0,
       "backfilled": false
     }
