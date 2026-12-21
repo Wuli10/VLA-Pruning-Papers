@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:14:16Z",
+  "updated_at": "2026-12-21T16:06:06Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -334,6 +334,21 @@
       "method_category": "Training-free",
       "latest_version": "v1",
       "code_status": "No verifiable public code URL reported in paper"
+    },
+    {
+      "canonical_id": "arxiv:2612.30283",
+      "arxiv_id": "2612.30283",
+      "title": "CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models",
+      "submitted_utc": "2026-12-18T08:22:02Z",
+      "first_public_date": "2026-12-21",
+      "first_public_basis": "Listed in arXiv cs.RO new submissions for Monday 21 December 2026; v1 submission history is 18 December 2026",
+      "url": "https://arxiv.org/abs/2612.30283",
+      "first_seen_report": "reports/vla_pruning/2026-12-22.md",
+      "scope": "Training-based progress-guided selection of historical visual memory tokens for pi0.5 robotic manipulation; main-view SigLIP anchor memory, multi-view current queries, RMBench/RoboTwin-MeM/real robot; current-frame visual token compression and end-to-end latency not evaluated",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-based",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code URL reported in paper"
     }
   ],
   "supplementary_papers": [
@@ -568,6 +583,22 @@
       "method_category": "Mixed",
       "latest_version": "v1",
       "code_status": "No verifiable public code URL reported in paper"
+    },
+    {
+      "canonical_id": "arxiv:2612.29796",
+      "arxiv_id": "2612.29796",
+      "title": "Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning",
+      "submitted_utc": "2026-12-17T23:58:57Z",
+      "first_public_date": null,
+      "first_public_basis": "Public OpenReview discussion predates December 2026 arXiv posting; exact first public date not verified. arXiv cs.CV new list shows Monday 21 December 2026",
+      "url": "https://arxiv.org/abs/2612.29796",
+      "openreview_url": "https://openreview.net/forum?id=NbOb94qWwu",
+      "first_seen_report": "reports/vla_pruning/2026-12-22.md",
+      "scope": "Training-based answer-sensitive visual token selector for frozen VLMs; question answering and video QA only, no VLA or robotic manipulation experiments",
+      "status": "OpenReview ICLR 2027 submission and arXiv v1; authors claim acceptance but official conference decision not verified",
+      "method_category": "Training-based",
+      "latest_version": "v1",
+      "code_status": "Author project page currently says Code soon; no verified public code repository"
     }
   ],
   "scans": [
@@ -1070,6 +1101,16 @@
       "new_supplementary_count": 0,
       "updated_primary_count": 0,
       "backfilled": false
+    },
+    {
+      "report_date": "2026-12-22",
+      "window_start_utc": "2026-12-18T16:04:13Z",
+      "window_end_utc": "2026-12-21T16:04:13Z",
+      "report_path": "reports/vla_pruning/2026-12-22.md",
+      "new_primary_count": 1,
+      "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": true
     }
   ]
 }
