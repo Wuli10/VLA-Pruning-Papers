@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T01:44:19Z",
+  "updated_at": "2026-12-24T16:05:26Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -673,6 +673,21 @@
       "latest_version": "v1",
       "code_url": "https://github.com/chssong/relevance-trap",
       "code_status": "Public implementation visible in author repository"
+    },
+    {
+      "canonical_id": "arxiv:2612.38367",
+      "arxiv_id": "2612.38367",
+      "title": "Reading More from the Kept Tokens: Receiver-Side Adaptation for Visual Token Compression",
+      "submitted_utc": "2026-12-23T05:27:10Z",
+      "first_public_date": "2026-12-24",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Thursday 24 December 2026; v1 submission history is 23 December 2026",
+      "url": "https://arxiv.org/abs/2612.38367",
+      "first_seen_report": "reports/vla_pruning/2026-12-25.md",
+      "scope": "Training-based receiver-side LoRA adaptation for compressed visual token inputs in VLMs; evaluated on Qwen2.5-VL and LLaVA-OneVision only, no VLA or robotic manipulation experiment",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-based",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code URL reported in arXiv abstract"
     }
   ],
   "scans": [
@@ -1203,6 +1218,16 @@
       "report_path": "reports/vla_pruning/2026-12-24.md",
       "new_primary_count": 2,
       "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-25",
+      "window_start_utc": "2026-12-21T16:05:26Z",
+      "window_end_utc": "2026-12-24T16:05:26Z",
+      "report_path": "reports/vla_pruning/2026-12-25.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 1,
       "updated_primary_count": 0,
       "backfilled": false
     }
