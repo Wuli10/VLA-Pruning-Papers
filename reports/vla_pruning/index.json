@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T16:06:06Z",
+  "updated_at": "2026-12-24T01:44:19Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -349,6 +349,36 @@
       "method_category": "Training-based",
       "latest_version": "v1",
       "code_status": "No verifiable public code URL reported in paper"
+    },
+    {
+      "canonical_id": "arxiv:2612.37219",
+      "arxiv_id": "2612.37219",
+      "title": "InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification",
+      "submitted_utc": "2026-12-22T14:56:00Z",
+      "first_public_date": "2026-12-23",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Wednesday 23 December 2026; v1 submission history is 22 December 2026",
+      "url": "https://arxiv.org/abs/2612.37219",
+      "first_seen_report": "reports/vla_pruning/2026-12-24.md",
+      "scope": "Training-based action-guided multi-view visual-token selection after vision encoder; shared front/wrist camera budget, frozen VLA with trained 0.725M selector; OpenVLA-OFT, StarVLA-alpha and pi0.5 on LIBERO, Franka FR3 real robot; end-to-end latency measured",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-based",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code URL reported in paper"
+    },
+    {
+      "canonical_id": "arxiv:2612.36153",
+      "arxiv_id": "2612.36153",
+      "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
+      "submitted_utc": "2026-12-22T02:39:22Z",
+      "first_public_date": "2026-12-23",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Wednesday 23 December 2026; v1 submission history is 22 December 2026",
+      "url": "https://arxiv.org/abs/2612.36153",
+      "first_seen_report": "reports/vla_pruning/2026-12-24.md",
+      "scope": "Training-free visual-token pruning after visual encoder and before multi-candidate action verification transformer; generation remains dense; OpenVLA, MolmoAct, MolmoAct2 and GR00T N1.7 on LIBERO, SimplerEnv and real UR10e; verification-stage latency measured but no end-to-end one-shot speedup",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-free",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code URL reported in paper"
     }
   ],
   "supplementary_papers": [
@@ -599,6 +629,50 @@
       "method_category": "Training-based",
       "latest_version": "v1",
       "code_status": "Author project page currently says Code soon; no verified public code repository"
+    },
+    {
+      "canonical_id": "arxiv:2612.32937",
+      "arxiv_id": "2612.32937",
+      "title": "TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation",
+      "submitted_utc": "2026-12-20T06:38:19Z",
+      "first_public_date": "2026-12-22",
+      "first_public_basis": "First listed in arXiv cs.CV new submissions for Tuesday 22 December 2026; v1 submission timestamp predates announcement",
+      "url": "https://arxiv.org/abs/2612.32937",
+      "first_seen_report": "reports/vla_pruning/2026-12-23.md",
+      "scope": "VLA mask-guided retrieval of auxiliary SAM3 and DA3 features for robotic manipulation; no pruning of original VLA visual tokens; full-model latency exceeds matched baseline",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-based",
+      "latest_version": "v1"
+    },
+    {
+      "canonical_id": "arxiv:2612.33969",
+      "arxiv_id": "2612.33969",
+      "title": "Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN",
+      "submitted_utc": "2026-12-21T04:07:34Z",
+      "first_public_date": "2026-12-22",
+      "first_public_basis": "First listed in arXiv cs.CV new submissions for Tuesday 22 December 2026; v1 submission timestamp predates announcement",
+      "url": "https://arxiv.org/abs/2612.33969",
+      "first_seen_report": "reports/vla_pruning/2026-12-23.md",
+      "scope": "Training-free event-structured historical visual memory compression for vision-language navigation; no robotic manipulation evaluation",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-free",
+      "latest_version": "v1"
+    },
+    {
+      "canonical_id": "arxiv:2612.34553",
+      "arxiv_id": "2612.34553",
+      "title": "The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning",
+      "submitted_utc": "2026-12-21T11:20:13Z",
+      "first_public_date": "2026-12-22",
+      "first_public_basis": "First listed in arXiv cs.CV new submissions for Tuesday 22 December 2026; v1 submission timestamp predates announcement",
+      "url": "https://arxiv.org/abs/2612.34553",
+      "first_seen_report": "reports/vla_pruning/2026-12-23.md",
+      "scope": "Training-free VLM visual-token pruning with complementary context restoration; no VLA or robotic manipulation experiments",
+      "status": "arXiv v1 preprint; authors claim AAAI 2027 acceptance, not independently verified with official conference decision",
+      "method_category": "Training-free",
+      "latest_version": "v1",
+      "code_url": "https://github.com/chssong/relevance-trap",
+      "code_status": "Public implementation visible in author repository"
     }
   ],
   "scans": [
@@ -1111,6 +1185,26 @@
       "new_supplementary_count": 0,
       "updated_primary_count": 0,
       "backfilled": true
+    },
+    {
+      "report_date": "2026-12-23",
+      "window_start_utc": "2026-12-20T01:46:19Z",
+      "window_end_utc": "2026-12-23T01:46:19Z",
+      "report_path": "reports/vla_pruning/2026-12-23.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 3,
+      "updated_primary_count": 0,
+      "backfilled": true
+    },
+    {
+      "report_date": "2026-12-24",
+      "window_start_utc": "2026-12-21T01:38:07Z",
+      "window_end_utc": "2026-12-24T01:38:07Z",
+      "report_path": "reports/vla_pruning/2026-12-24.md",
+      "new_primary_count": 2,
+      "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": false
     }
   ]
 }
