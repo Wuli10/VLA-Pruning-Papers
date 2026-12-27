@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T16:05:26Z",
+  "updated_at": "2026-12-27T01:34:49Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -688,6 +688,36 @@
       "method_category": "Training-based",
       "latest_version": "v1",
       "code_status": "No verifiable public code URL reported in arXiv abstract"
+    },
+    {
+      "canonical_id": "arxiv:2612.40503",
+      "arxiv_id": "2612.40503",
+      "title": "PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning",
+      "submitted_utc": "2026-12-24T07:40:40Z",
+      "first_public_date": "2026-12-25",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Friday 25 December 2026; v1 submission history is 24 December 2026",
+      "url": "https://arxiv.org/abs/2612.40503",
+      "first_seen_report": "reports/vla_pruning/2026-12-26.md",
+      "scope": "Training-based plane-guided multi-view visual-token compression for VLM 3D spatial question answering on VSI-Bench, ScanQA, SQA3D; no VLA or robotic manipulation experiment",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-based",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code URL reported in arXiv abstract"
+    },
+    {
+      "canonical_id": "arxiv:2612.40712",
+      "arxiv_id": "2612.40712",
+      "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
+      "submitted_utc": "2026-12-24T10:10:16Z",
+      "first_public_date": "2026-12-25",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Friday 25 December 2026; v1 submission history is 24 December 2026",
+      "url": "https://arxiv.org/abs/2612.40712",
+      "first_seen_report": "reports/vla_pruning/2026-12-26.md",
+      "scope": "VLM visual-token selection analysis of relevance score spacing for DPP and MMR across five models and three benchmarks; no VLA or robotic manipulation experiment",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Analysis / not a VLA method",
+      "latest_version": "v1",
+      "code_status": "https://github.com/zju-SWJ/ScoreSpacing"
     }
   ],
   "scans": [
@@ -1228,6 +1258,26 @@
       "report_path": "reports/vla_pruning/2026-12-25.md",
       "new_primary_count": 0,
       "new_supplementary_count": 1,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-26",
+      "window_start_utc": "2026-12-23T06:26:48Z",
+      "window_end_utc": "2026-12-26T06:26:48Z",
+      "report_path": "reports/vla_pruning/2026-12-26.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 2,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-27",
+      "window_start_utc": "2026-12-24T01:34:49Z",
+      "window_end_utc": "2026-12-27T01:34:49Z",
+      "report_path": "reports/vla_pruning/2026-12-27.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 0,
       "updated_primary_count": 0,
       "backfilled": false
     }
