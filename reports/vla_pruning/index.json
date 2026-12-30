@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T01:30:43Z",
+  "updated_at": "2026-12-30T06:26:44Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -178,10 +178,12 @@
       "url": "https://arxiv.org/abs/2612.05108",
       "first_seen_report": "reports/vla_pruning/2026-12-05.md",
       "scope": "Training-free joint pre-vision-encoder patch and pre-LLM visual token pruning; pi0.5/OpenVLA-OFT on LIBERO, base+wrist camera real robot",
-      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "status": "arXiv v2 preprint; no verified conference acceptance",
       "method_category": "Training-free",
-      "latest_version": "v1",
-      "code_status": "Authors say code will be released; no public code link in paper"
+      "latest_version": "v2",
+      "code_status": "Authors say code will be released; no public code link in paper",
+      "latest_version_submitted_utc": "2026-12-29T03:48:55Z",
+      "latest_version_note": "v2 adds a literature citation and renumbers references; no substantive abstract, method or main result change verified"
     },
     {
       "canonical_id": "arxiv:2612.06518",
@@ -1296,6 +1298,16 @@
       "window_start_utc": "2026-12-26T01:30:43Z",
       "window_end_utc": "2026-12-29T01:30:43Z",
       "report_path": "reports/vla_pruning/2026-12-29.md",
+      "new_primary_count": 0,
+      "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2026-12-30",
+      "window_start_utc": "2026-12-27T06:26:44Z",
+      "window_end_utc": "2026-12-30T06:26:44Z",
+      "report_path": "reports/vla_pruning/2026-12-30.md",
       "new_primary_count": 0,
       "new_supplementary_count": 0,
       "updated_primary_count": 0,
