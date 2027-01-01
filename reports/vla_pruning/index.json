@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T16:02:37Z",
+  "updated_at": "2027-01-01T06:47:42Z",
   "primary_papers": [
     {
       "canonical_id": "arxiv:2611.02284",
@@ -381,6 +381,24 @@
       "method_category": "Training-free",
       "latest_version": "v1",
       "code_status": "No verifiable public code URL reported in paper"
+    },
+    {
+      "canonical_id": "arxiv:2612.50662",
+      "arxiv_id": "2612.50662",
+      "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+      "authors": [
+        "Xuji Zhang"
+      ],
+      "submitted_utc": "2026-12-31T15:09:33Z",
+      "first_public_date": "2027-01-01",
+      "first_public_basis": "Listed in arXiv cs.RO new submissions for Friday 1 January 2027; v1 submission history is 31 December 2026",
+      "url": "https://arxiv.org/abs/2612.50662",
+      "first_seen_report": "reports/vla_pruning/2027-01-01.md",
+      "scope": "Training-based bounded historical visual KV selection and eviction after visual encoding; pi0.5 on simulated RoboMME manipulation with fixed base and wrist cameras; no current-frame image-token pruning; server step time slower than baseline",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-based",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code link in paper"
     }
   ],
   "supplementary_papers": [
@@ -720,6 +738,46 @@
       "method_category": "Analysis / not a VLA method",
       "latest_version": "v1",
       "code_status": "https://github.com/zju-SWJ/ScoreSpacing"
+    },
+    {
+      "canonical_id": "arxiv:2612.49553",
+      "arxiv_id": "2612.49553",
+      "title": "When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection",
+      "authors": [
+        "Rui Peng"
+      ],
+      "submitted_utc": "2026-12-31T01:42:49Z",
+      "first_public_date": "2027-01-01",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Friday 1 January 2027; v1 submission history is 31 December 2026",
+      "url": "https://arxiv.org/abs/2612.49553",
+      "first_seen_report": "reports/vla_pruning/2027-01-01.md",
+      "scope": "Training-free resize-versus-prune routing and intact-token selection for VLMs; Qwen3.5-9B and Qwen3-VL-4B; no VLA or robotic manipulation experiment",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-free",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code link reported in arXiv abstract"
+    },
+    {
+      "canonical_id": "arxiv:2612.50011",
+      "arxiv_id": "2612.50011",
+      "title": "Blind Drift: Visual Token Compression Pushes Video-LLMs Toward Answering Without Seeing",
+      "authors": [
+        "Kanghee Lee",
+        "JaeHyeong Bae",
+        "Seungmin Park",
+        "Seungjin Jung",
+        "Jongwon Choi"
+      ],
+      "submitted_utc": "2026-12-31T07:51:38Z",
+      "first_public_date": "2027-01-01",
+      "first_public_basis": "Listed in arXiv cs.CV new submissions for Friday 1 January 2027; v1 submission history is 31 December 2026",
+      "url": "https://arxiv.org/abs/2612.50011",
+      "first_seen_report": "reports/vla_pruning/2027-01-01.md",
+      "scope": "Training-based gradient-distilled visual-sensitivity selector for compressed Video-LLM inputs and MustSee video QA evaluation; no VLA or robotic manipulation experiment",
+      "status": "arXiv v1 preprint; no verified conference acceptance",
+      "method_category": "Training-based",
+      "latest_version": "v1",
+      "code_status": "No verifiable public code link reported in arXiv abstract"
     }
   ],
   "scans": [
@@ -1320,6 +1378,16 @@
       "report_path": "reports/vla_pruning/2026-12-31.md",
       "new_primary_count": 0,
       "new_supplementary_count": 0,
+      "updated_primary_count": 0,
+      "backfilled": false
+    },
+    {
+      "report_date": "2027-01-01",
+      "window_start_utc": "2026-12-29T06:47:42Z",
+      "window_end_utc": "2027-01-01T06:47:42Z",
+      "report_path": "reports/vla_pruning/2027-01-01.md",
+      "new_primary_count": 1,
+      "new_supplementary_count": 2,
       "updated_primary_count": 0,
       "backfilled": false
     }
